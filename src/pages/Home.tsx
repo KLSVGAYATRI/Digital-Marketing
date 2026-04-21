@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
-import AIMLSection from "@/components/AIMLSection";
+import FullStackSection from "@/components/FullStackSection";
 import StatsSection from "@/components/StatsSection";
 import ProgramSection from "@/components/ProgramSection";
 import CompaniesSection from "@/components/CompaniesSection";
@@ -19,7 +19,7 @@ export default function Home() {
       <main className="flex-grow">
         <Hero onApply={() => setShowForm(true)} />
         <About />
-        <AIMLSection />
+        <FullStackSection />
         <StatsSection />
         <ProgramSection onApply={() => setShowForm(true)} />
         <CompaniesSection />
