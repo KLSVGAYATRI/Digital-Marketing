@@ -16,7 +16,7 @@ export default function CompaniesSection() {
         <span className="text-blue-600 font-semibold text-sm uppercase tracking-widest">Placement</span>
         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">Where Our Alumni Work</h2>
         <p className="text-slate-500 mt-3 text-base max-w-xl mx-auto">
-          Our interns go on to build careers as Full Stack Python developers at leading tech companies across India and beyond.
+          Our Digital Marketing interns go on to build careers at leading tech companies, agencies, and startups across India and beyond.
         </p>
       </div>
 

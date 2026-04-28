@@ -1,26 +1,26 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Server, Globe, Database } from "lucide-react";
+import { Search, Megaphone, BarChart3 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export default function DataAnalyticsSection() {
   const features = [
     {
-      title: "Backend Development",
-      icon: <Server className="w-8 h-8 text-blue-700" />,
-      desc: "Build scalable REST APIs and server-side logic using Flask and Django — the two dominant Python web frameworks trusted by industry.",
+      title: "SEO & Organic Growth",
+      icon: <Search className="w-8 h-8 text-blue-700" />,
+      desc: "Drive sustainable traffic through On-Page SEO, Off-Page SEO, keyword research, and content strategy that ranks your site at the top of Google.",
       gradient: "from-blue-50 to-blue-100 dark:from-blue-900/20 dark:to-blue-800/20"
     },
     {
-      title: "Frontend Engineering",
-      icon: <Globe className="w-8 h-8 text-blue-700" />,
-      desc: "Craft responsive, component-driven user interfaces with React.js and modern JavaScript (ES6+), consuming the APIs you build.",
+      title: "Paid Advertising & Campaigns",
+      icon: <Megaphone className="w-8 h-8 text-blue-700" />,
+      desc: "Launch high-ROI campaigns using Google Ads (PPC), Facebook & Instagram Ads, and Performance Marketing strategies that generate real leads for real businesses.",
       gradient: "from-indigo-50 to-blue-50 dark:from-indigo-900/20 dark:to-blue-900/20"
     },
     {
-      title: "Database & Deployment",
-      icon: <Database className="w-8 h-8 text-blue-700" />,
-      desc: "Design relational and NoSQL schemas with MySQL and MongoDB, manage migrations via ORM, and ship to production using Docker and cloud platforms.",
+      title: "Analytics & Growth Strategy",
+      icon: <BarChart3 className="w-8 h-8 text-blue-700" />,
+      desc: "Measure what matters with Web Analytics, Google Analytics, and Marketing Automation to optimise funnels, track conversions, and scale what works.",
       gradient: "from-cyan-50 to-blue-50 dark:from-cyan-900/20 dark:to-blue-900/20"
     }
   ];
@@ -29,9 +29,9 @@ export default function DataAnalyticsSection() {
     <section id="analytics-core" className="py-24 bg-slate-50 dark:bg-slate-900/50">
       <div className="container mx-auto px-4 md:px-6">
         <div className="mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Master Full Stack Python Pillars</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">Master Digital Marketing Pillars</h2>
           <p className="text-muted-foreground text-lg max-w-2xl">
-            Our curriculum is built on the three essential layers of modern Python-powered web development.
+            Our curriculum is built on the three essential pillars of modern digital marketing — organic, paid, and analytics.
           </p>
         </div>
 

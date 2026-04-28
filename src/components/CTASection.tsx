@@ -13,10 +13,10 @@ export default function CTASection({ onApply }: Props) {
 
       <div className="max-w-6xl relative z-10 mx-auto px-6 text-center">
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 tracking-tight">
-          Ready to Become a Python Developer?
+          Ready to Become a Digital Marketing Expert?
         </h2>
         <p className="text-blue-100 text-xl max-w-2xl mx-auto mb-10">
-          Join Pixelwind Technologies and build scalable full stack applications using the frameworks trusted by world-class engineering teams.
+          Join Pixelwind Technologies and master the strategies used by world-class marketers to drive traffic, generate leads, and grow businesses online.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

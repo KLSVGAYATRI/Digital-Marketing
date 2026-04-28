@@ -18,10 +18,10 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-slate-400 max-w-sm">
-              Transforming ambition into expertise. We build the next generation of Full Stack Python developers through hands-on, industry-grade project experience.
+              Transforming ambition into expertise. We build the next generation of Digital Marketing professionals through hands-on, campaign-driven industry experience.
             </p>
           </div>
-          
+
           <div>
             <h4 className="text-white font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2">
@@ -31,7 +31,7 @@ export default function Footer() {
               <li><a href="#contact" className="hover:text-primary transition-colors">Apply Now</a></li>
             </ul>
           </div>
-          
+
           <div>
             <h4 className="text-white font-semibold mb-4">Contact Info</h4>
             <ul className="space-y-2 text-slate-400">
@@ -41,7 +41,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        
+
         <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-slate-500">
             &copy; {new Date().getFullYear()} Pixelwind Technologies. All rights reserved.

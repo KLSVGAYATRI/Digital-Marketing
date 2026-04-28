@@ -3,43 +3,54 @@ import { motion } from "framer-motion";
 import { CheckCircle2, Clock, Code2, Award, Layers } from "lucide-react";
 
 const topics = [
-  "Python Fundamentals & Syntax",
-  "Object-Oriented Programming (OOP)",
-  "Data Structures in Python",
-  "HTML5, CSS3 & Responsive Design",
-  "JavaScript (ES6+) & DOM Manipulation",
-  "React.js Component Architecture",
-  "Flask Framework & Routing",
-  "Django Framework & MVT Pattern",
-  "REST API Development & Testing",
-  "MySQL & MongoDB Database Design",
-  "ORM — SQLAlchemy / Django ORM",
-  "Authentication: JWT & Session Handling",
-  "Git & GitHub Version Control",
-  "Docker Basics & Cloud Deployment",
-  "API Integrations & Real-time Apps",
+  // Phase 1: Foundations (0–30 Hours)
+  "Digital Marketing Introduction & Foundations - 7 Hrs",
+  "HTML & CSS - 7 Hrs",
+  "WordPress Website Creation & Optimization - 7 Hrs",
+  "Canva Design for Marketing Creatives - 7 Hrs",
+  "Basics of SEO - 7 Hrs",
+  // Phase 2: SEO & Organic Growth (30–70 Hours)
+  "On-Page SEO & Technical SEO - 7 Hrs",
+  "Off-Page SEO & Link Building - 7 Hrs",
+  "Keyword Research & Competitor Analysis - 7 Hrs",
+  "Blogging & Content Strategy - 7 Hrs",
+  "YouTube Marketing & Video Trends - 7 Hrs",
+  // Phase 3: Paid Advertising (70–110 Hours)
+  "Google Ads — Search & Display Campaigns - 7 Hrs",
+  "Cost Per Click (CPC) & Bidding Strategies - 7 Hrs",
+  "Facebook & Instagram Ads - 7 Hrs",
+  "Performance Marketing & Lead Generation - 7 Hrs",
+  // Phase 4: Social Media & Branding (110–140 Hours)
+  "Social Media Marketing (SMM) - 7 Hrs",
+  "Influencer Marketing Strategies - 7 Hrs",
+  "Content Marketing & Copywriting - 7 Hrs",
+  "Online Reputation Management - 7 Hrs",
+  // Phase 5: Advanced & Analytics (140–160 Hours)
+  "Email Marketing & Automation - 7 Hrs",
+  "Web Analytics & Google Analytics - 7 Hrs",
+  "Affiliate Marketing & E-commerce Marketing - 7 Hrs",
 ];
 
 const tools = [
-  "Python 3.x",
-  "Flask",
-  "Django",
-  "React.js",
-  "JavaScript (ES6+)",
-  "MySQL",
-  "MongoDB",
-  "SQLAlchemy",
-  "JWT Auth",
-  "Docker",
-  "Git & GitHub",
-  "Postman",
-  "VS Code",
-  "Vercel / Render",
+  "Google Ads",
+  "Google Analytics",
+  "Facebook Ads Manager",
+  "WordPress",
+  "Canva",
+  "SEMrush / Ahrefs",
+  "Mailchimp",
+  "HubSpot",
+  "Google Search Console",
+  "Meta Business Suite",
+  "YouTube Studio",
+  "Google Tag Manager",
+  "Hootsuite",
+  "Hotjar",
 ];
 
 const durations = [
-  { label: "2 Months", desc: "Python Full Stack Foundations", color: "border-blue-200 bg-blue-50", accent: "text-blue-600" },
-  { label: "3 Months", desc: "Professional Full Stack Developer", color: "border-blue-200 bg-blue-50", accent: "text-blue-600" },
+  
+  { label: "160 Hours", desc: "Structured 5-Phase Curriculum", color: "border-blue-200 bg-blue-50", accent: "text-blue-600" },
 ];
 
 interface Props { onApply: () => void; }
@@ -55,14 +66,14 @@ export default function ProgramSection({ onApply }: Props) {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-slate-900">Internship Program Details</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-slate-900">160-Hour Digital Marketing Program</h2>
           <p className="text-slate-500 text-lg max-w-2xl mx-auto">
-            Choose your learning track. All programs include AICTE Certification and placement support.
+            A structured, hands-on curriculum designed to build real-world marketing skills. Includes AICTE Certification and 100% placement support.
           </p>
         </motion.div>
 
         {/* Duration options */}
-        <div className="grid sm:grid-cols-2 gap-5 mb-12 max-w-4xl mx-auto">
+        <div className={`grid ${durations.length === 1 ? 'grid-cols-1' : 'sm:grid-cols-2'} gap-5 mb-12 max-w-4xl mx-auto`}>
           {durations.map((d, i) => (
             <motion.div
               key={i}
@@ -129,7 +140,7 @@ export default function ProgramSection({ onApply }: Props) {
                   initial={{ opacity: 0, y: 8 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
-                  transition={{ delay: 0.05 + i * 0.05 }}
+                  transition={{ delay: 0.05 + i * 0.04 }}
                   className="flex items-start gap-3"
                 >
                   <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0 mt-0.5" />
@@ -153,7 +164,7 @@ export default function ProgramSection({ onApply }: Props) {
               Tools & Platforms
             </h3>
             <p className="text-slate-500 text-sm mb-6">
-              Hands-on experience with industry-standard tools used at top tech companies.
+              Hands-on experience with industry-standard marketing tools used by top agencies and brands.
             </p>
             <div className="flex flex-wrap gap-3">
               {tools.map((tool, i) => (
@@ -172,7 +183,7 @@ export default function ProgramSection({ onApply }: Props) {
 
             <div className="mt-8 p-4 bg-blue-50 rounded-xl border border-blue-100">
               <p className="text-sm text-blue-800 font-medium">
-                No paid software required — all tools are free or open-source. Just a browser, VS Code, and curiosity.
+                No paid software required — most tools offer free tiers or trial plans. Just a browser and ambition.
               </p>
             </div>
           </motion.div>

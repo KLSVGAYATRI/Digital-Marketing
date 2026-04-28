@@ -9,17 +9,11 @@ const Counter = ({ end, suffix = "", label }: { end: number, suffix?: string, la
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
-        if (entries[0].isIntersecting) {
-          setIsVisible(true);
-        }
+        if (entries[0].isIntersecting) setIsVisible(true);
       },
       { threshold: 0.5 }
     );
-
-    if (nodeRef.current) {
-      observer.observe(nodeRef.current);
-    }
-
+    if (nodeRef.current) observer.observe(nodeRef.current);
     return () => observer.disconnect();
   }, []);
 
@@ -28,7 +22,6 @@ const Counter = ({ end, suffix = "", label }: { end: number, suffix?: string, la
       let start = 0;
       const duration = 2000;
       const increment = end / (duration / 16);
-      
       const timer = setInterval(() => {
         start += increment;
         if (start >= end) {
@@ -38,7 +31,6 @@ const Counter = ({ end, suffix = "", label }: { end: number, suffix?: string, la
           setCount(Math.floor(start));
         }
       }, 16);
-
       return () => clearInterval(timer);
     }
   }, [end, isVisible]);
@@ -58,16 +50,16 @@ export default function StatsSection() {
     <section id="stats" className="py-24 bg-white dark:bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Why Full Stack Python?</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">Why Digital Marketing?</h2>
           <p className="text-muted-foreground text-lg">
-            Python is the most in-demand backend language. Companies hire full stack developers who can ship end-to-end products.
+            Every business needs a digital presence. Skilled marketers who can drive traffic and convert leads are the most in-demand professionals of the decade.
           </p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-border">
-          <Counter end={85} suffix="%" label="Tech Companies Use Python" />
-          <Counter end={3} suffix="x" label="Faster API Development" />
-          <Counter end={60} suffix="%" label="Higher Placement Rate" />
+          <Counter end={93} suffix="%" label="Businesses Investing in Digital Marketing" />
+          <Counter end={3} suffix="x" label="Higher ROI vs. Traditional Advertising" />
+          <Counter end={60} suffix="%" label="Faster Career Growth with Certified Skills" />
         </div>
       </div>
     </section>

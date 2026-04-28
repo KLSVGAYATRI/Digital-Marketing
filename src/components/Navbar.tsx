@@ -5,8 +5,8 @@ interface Props { onApply: () => void; }
 
 const navLinks = [
   { name: "About", href: "#about" },
-  { name: "Stack", href: "#analytics-core" },
-  { name: "Why Python", href: "#stats" },
+  { name: "Marketing", href: "#analytics-core" },
+  { name: "Why DM", href: "#stats" },
   { name: "Program", href: "#program" },
   { name: "Companies", href: "#companies" },
   { name: "Contact", href: "#contact" },
@@ -35,36 +35,23 @@ export default function Navbar({ onApply }: Props) {
   return (
     <header
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-white shadow-md"
-          : "bg-transparent"
+        scrolled ? "bg-white shadow-md" : "bg-transparent"
       }`}
     >
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Logo */}
-        <button
-          onClick={() => scrollTo("#hero")}
-          className="flex items-center gap-3 focus:outline-none"
-        >
+        <button onClick={() => scrollTo("#hero")} className="flex items-center gap-3 focus:outline-none">
           <img
             src="/logo.ico"
             alt="PixelWind logo"
             className="w-8 h-8 rounded-lg bg-white/10 shadow-sm ring-1 ring-white/10"
           />
           <div className="flex flex-col leading-tight text-left">
-            <span
-              className={`font-semibold text-base tracking-tight transition-colors ${
-                scrolled ? "text-slate-900" : "text-white"
-              }`}
-            >
+            <span className={`font-semibold text-base tracking-tight transition-colors ${scrolled ? "text-slate-900" : "text-white"}`}>
               PixelWind
             </span>
-            <span
-              className={`text-xs uppercase tracking-[0.28em] transition-colors ${
-                scrolled ? "text-slate-500" : "text-slate-300/80"
-              }`}
-            >
-              Python Dev Internship
+            <span className={`text-xs uppercase tracking-[0.28em] transition-colors ${scrolled ? "text-slate-500" : "text-slate-300/80"}`}>
+              Digital Marketing Internship
             </span>
           </div>
         </button>
@@ -92,7 +79,7 @@ export default function Navbar({ onApply }: Props) {
           </button>
         </nav>
 
-        {/* Mobile Menu Toggle */}
+        {/* Mobile Toggle */}
         <button
           className="md:hidden p-2 rounded-md"
           onClick={() => setMobileOpen(!mobileOpen)}

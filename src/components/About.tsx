@@ -9,21 +9,21 @@ export default function About() {
       icon: <Target className="w-6 h-6 text-blue-600" />,
       bg: "bg-blue-50",
       border: "border-blue-100",
-      text: "To bridge the gap between academic learning and industry requirements by providing hands-on Full Stack Python Development experience that gets students job-ready.",
+      text: "To bridge the gap between academic learning and industry requirements by providing hands-on Digital Marketing experience that gets students job-ready for MNCs, agencies, and startups.",
     },
     {
       title: "Our Vision",
       icon: <Lightbulb className="w-6 h-6 text-amber-600" />,
       bg: "bg-amber-50",
       border: "border-amber-100",
-      text: "Creating a future where every ambitious graduate has the tools and real-world skills to architect and ship scalable web applications using Python-powered stacks.",
+      text: "Redefining the digital learning system globally — creating a future where every ambitious graduate can run high-performing campaigns and drive measurable business growth online.",
     },
     {
       title: "Why Choose Us",
       icon: <Trophy className="w-6 h-6 text-green-600" />,
       bg: "bg-green-50",
       border: "border-green-100",
-      text: "Industry-expert mentors, live project portfolios, AICTE-recognized certification, and dedicated placement assistance to launch your development career.",
+      text: "Industry-expert mentors, live campaign portfolios, AICTE-recognized certification, and 100% placement assistance to launch your Digital Marketing career.",
     },
   ];
 
@@ -31,6 +31,7 @@ export default function About() {
     { icon: <Users className="w-5 h-5 text-blue-600" />, label: "500+ Interns Trained" },
     { icon: <BookOpen className="w-5 h-5 text-blue-600" />, label: "AICTE Certified Program" },
     { icon: <Briefcase className="w-5 h-5 text-blue-600" />, label: "50+ Hiring Partners" },
+    { icon: <Briefcase className="w-5 h-5 text-blue-600" />, label: "APSCHE" },
   ];
 
   return (
@@ -49,20 +50,20 @@ export default function About() {
             <div>
               <span className="text-blue-600 font-semibold text-sm uppercase tracking-widest">Introduction</span>
               <h2 className="text-3xl md:text-4xl font-bold mt-2 mb-5 text-slate-900">
-                What is Full Stack Python Development?
+                What is Digital Marketing?
               </h2>
               <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-full px-3 py-1 mb-5">
                 <span className="w-2 h-2 rounded-full bg-blue-500"></span>
-                <span className="text-blue-700 text-xs font-semibold">End-to-End Web Engineering</span>
+                <span className="text-blue-700 text-xs font-semibold">Drive Traffic. Generate Leads. Grow Revenue.</span>
               </div>
               <p className="text-slate-600 text-base leading-relaxed mb-4">
-                Full Stack Python Development is the practice of building complete web applications — from interactive frontend UIs to robust backend APIs and managed databases — using Python as the core language. Developers work across the entire product lifecycle: designing REST APIs with Flask or Django, building dynamic interfaces with React, and deploying production-ready services to the cloud.
+                Digital Marketing is the practice of promoting products and services through digital channels — search engines, social media, email, paid ads, and content — to reach and convert the right audience at the right time. It combines creativity with data to build brand awareness, generate qualified leads, and maximise return on investment.
               </p>
               <p className="text-slate-600 text-base leading-relaxed mb-4">
-                The stack follows a structured architecture: React handles the client-side experience, Python-powered Flask or Django manages business logic and API routes, SQLAlchemy or Django ORM communicates with relational databases, and Docker plus cloud platforms bring everything into production at scale.
+                A modern digital marketer works across a structured funnel: attracting visitors through SEO and paid campaigns, engaging them with compelling content, converting leads through landing pages and email sequences, and retaining customers through social media and reputation management.
               </p>
               <p className="text-slate-600 text-base leading-relaxed mb-8">
-                In today's engineering landscape, Python is the most versatile backend language. Mastering Flask, Django, JWT authentication, RESTful API design, and modern deployment pipelines enables developers to build SaaS platforms, fintech services, e-commerce systems, and real-time applications that reach millions of users.
+                Pixelwind was founded in 2021 in Vizag and has grown into one of the most recognized Web Development and Digital Marketing education platforms in Andhra Pradesh and Telangana — equipping graduates with the skills to get placed in MNCs, Start-Ups, Advertising Agencies, and Digital Marketing Companies.
               </p>
               <div className="flex flex-wrap gap-4">
                 {highlights.map((h, i) => (
@@ -77,13 +78,13 @@ export default function About() {
             <div className="relative">
               <div className="bg-gradient-to-br from-blue-600 to-cyan-500 rounded-2xl p-8 text-white shadow-xl shadow-blue-200">
                 <div className="text-5xl font-extrabold mb-1">2025</div>
-                <div className="text-blue-100 text-sm mb-6">The Python-Powered Web Era</div>
+                <div className="text-blue-100 text-sm mb-6">The Digital-First Business Era</div>
                 <div className="grid grid-cols-2 gap-4">
                   {[
-                    { val: "3", label: "Core Layers" },
-                    { val: "10+", label: "Frameworks & Tools" },
-                    { val: "85%", label: "Tech Co. Adoption" },
-                    { val: "#1", label: "Python Popularity" },
+                    { val: "5B+", label: "Internet Users" },
+                    { val: "160h", label: "Program Hours" },
+                    { val: "93%", label: "Business Online" },
+                    { val: "3x", label: "ROI vs. Traditional" },
                   ].map((s, i) => (
                     <div key={i} className="bg-white/10 rounded-xl p-4">
                       <div className="text-2xl font-bold">{s.val}</div>

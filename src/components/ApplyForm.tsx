@@ -53,7 +53,7 @@ export default function ApplyForm({ onClose }: Props) {
           <div className="bg-gradient-to-r from-blue-600 to-cyan-500 px-6 py-5 flex items-center justify-between">
             <div>
               <h2 className="text-white text-xl font-bold">Apply for Internship</h2>
-              <p className="text-blue-100 text-sm mt-0.5">Pixelwind Technologies — Full Stack Python Program</p>
+              <p className="text-blue-100 text-sm mt-0.5">Pixelwind Technologies — Digital Marketing Program</p>
             </div>
             <button onClick={onClose} className="text-white/80 hover:text-white transition-colors p-1">
               <X className="w-5 h-5" />
@@ -76,7 +76,6 @@ export default function ApplyForm({ onClose }: Props) {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="px-6 py-6 space-y-4">
-              {/* hidden formsubmit config */}
               <input type="hidden" name="_captcha" value="false" />
               <input type="hidden" name="_template" value="table" />
               <input type="hidden" name="_subject" value="New Internship Application - Pixelwind Technologies" />
@@ -141,15 +140,14 @@ export default function ApplyForm({ onClose }: Props) {
 
               <div className="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-semibold text-slate-600 mb-1.5">Program Duration *</label>
+                  <label className="block text-xs font-semibold text-slate-600 mb-1.5">Program *</label>
                   <select
                     name="duration"
                     required
                     className="w-full px-3 py-2.5 border border-slate-200 rounded-xl text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                   >
-                    <option value="">Select duration</option>
-                    <option value="2 Months">2 Months — Python Full Stack Foundations</option>
-                    <option value="3 Months">3 Months — Professional Full Stack Developer</option>
+                    <option value="">Select program</option>
+                    
                   </select>
                 </div>
                 <div>
@@ -165,6 +163,9 @@ export default function ApplyForm({ onClose }: Props) {
                     <option value="3rd Year">3rd Year</option>
                     <option value="4th Year">4th Year</option>
                     <option value="Graduate">Graduate</option>
+                    <option value="Working Professional">Working Professional</option>
+                    <option value="Freelancer">Freelancer</option>
+                    <option value="Business Owner">Business Owner</option>
                   </select>
                 </div>
               </div>
@@ -176,7 +177,7 @@ export default function ApplyForm({ onClose }: Props) {
                   <textarea
                     name="message"
                     rows={3}
-                    placeholder="Tell us about your interest in Full Stack Python Development..."
+                    placeholder="Tell us about your interest in Digital Marketing..."
                     className="w-full pl-9 pr-3 py-2.5 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
                   />
                 </div>
